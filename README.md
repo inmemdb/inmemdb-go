@@ -8,7 +8,7 @@ server workflows. This repository contains the embeddable Go implementation.
 ## Spec-Driven Development
 
 inMemDB follows spec-driven development using the
-[SpecScore](https://specscore.md/) specifications format: Markdown + YAML files
+[SpecScore](https://specscore.org/) specifications format: Markdown + YAML files
 for ideas, feature specs, requirements, acceptance criteria, scenarios, and
 implementation plans.
 
